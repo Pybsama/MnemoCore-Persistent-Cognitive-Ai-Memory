@@ -168,3 +168,4 @@ Reproduce with `PYTHONPATH=src python benchmarks/retrieval_eval.py`. Scores near
 MIT, see [LICENSE](LICENSE).
 
 <!-- mcp-name: io.github.RobinALG87/mnemocore-mcp -->
+- **[agent-firewall](https://github.com/RobinALG87/agent-firewall)** — Deterministic, zero-dependency stdio MCP security proxy with tool pinning, durable taint tracking, and secret scrubbing.
